@@ -30,7 +30,8 @@ public final class PySyntaxAnnotator extends PyAnnotatorBase implements DumbAwar
       new PyFStringsAnnotatorVisitor(holder),
       new PyPatternAnnotatorVisitor(holder),
       new PyTryExceptAnnotatorVisitor(holder),
-      new PyTypeParameterListAnnotatorVisitor(holder)
+      new PyTypeParameterListAnnotatorVisitor(holder),
+      new PyTypeHighlightingAnnotatorVisitor(holder)
     );
     for (PsiElementVisitor visitor : visitors) {
       psiElement.accept(visitor);
